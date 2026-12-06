@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>گروه جهادی تبلیغی مواسات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0d4a30;
+      --primary-dark: #083220;
+      --gold: #c59b3c;
+      --gold-light: #f6efe0;
+      --bg: #f8faf9;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #52606d;
+      --border: #e4e9e6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      background-color: var(--card);
+      border-bottom: 2px solid var(--gold);
+      padding: 14px 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 4px 16px rgba(13, 74, 48, 0.05);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+
+    .brand img {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      border-radius: 50%;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      padding: 56px 0 40px;
+      text-align: center;
+    }
+
+    .hero-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 28px;
+      box-shadow: 0 12px 32px rgba(13, 74, 48, 0.06);
+    }
+
+    .hero-logo {
+      width: 190px;
+      max-width: 65vw;
+      height: auto;
+      margin: 0 auto 20px;
+      display: block;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--gold-light);
+      color: var(--primary);
+      border: 1px solid rgba(197, 155, 60, 0.45);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+      color: var(--primary);
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .hero-desc {
+      max-width: 680px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .cta-group {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 13px 32px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 1rem;
+      border: 2px solid var(--gold);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--primary);
+      text-decoration: none;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border: 1.5px solid var(--primary);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--gold-light);
+    }
+
+    .section {
+      padding: 24px 0 40px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .feature-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    .feature-box h3 {
+      font-size: 1.05rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .feature-box p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .notice {
+      background: var(--gold-light);
+      border-right: 4px solid var(--gold);
+      border-radius: 14px;
+      padding: 18px 22px;
+      color: var(--text);
+      font-size: 0.94rem;
+      margin-top: 12px;
+    }
+
+    footer {
+      margin-top: auto;
+      background-color: var(--primary-dark);
+      color: #eef4f0;
+      padding: 24px 0;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #f3d285;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <img src="logo.jpg" alt="لوگوی گروه جهادی تبلیغی مواسات" />
+        <span>گروه جهادی تبلیغی مواسات</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#benefits">مزایا</a>
+        <a href="#join">عضویت</a>
+        <a href="https://eitaa.com/mobaleq" target="_blank" rel="noopener noreferrer">کانال ایتا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <img src="logo.jpg" alt="گروه جهادی تبلیغی مواسات" class="hero-logo" />
+          <span class="badge">فراخوان جذب عضو جدید</span>
+          <h1>گروه جهادی تبلیغی «مواسات»</h1>
+          <p class="hero-desc">
+            دعوت از علاقه‌مندان به فعالیت‌های جهادی، فرهنگی، تبلیغی و اجتماعی برای همراهی در مسیر خدمت، مسئولیت‌پذیری و کار تشکیلاتی. جهاد، فرصتی برای خدمت و ساختن است.
+          </p>
+          <div class="cta-group" id="join">
+            <!-- لینک گوگل فرم خود را به جای # قرار دهید -->
+            <a href="لینک_گوگل_فرم_شما_اینجا_قرار_گیرد" class="btn-primary" target="_blank" rel="noopener noreferrer">
+              فرم ثبت‌نام و اعلام آمادگی
+            </a>
+            <a href="https://eitaa.com/mobaleq" class="btn-secondary" target="_blank" rel="noopener noreferrer">
+              عضویت در کانال ایتا
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="benefits">
+      <div class="container">
+        <h2 class="section-title">مزایای عضویت و فعالیت در گروه</h2>
+        <div class="grid">
+          <div class="feature-box">
+            <h3>همراهی در جمع جهادگران</h3>
+            <p>حضور و هم‌افزایی در جمع فعالان عرصه خدمت، کار فرهنگی و اجتماعی.</p>
+          </div>
+          <div class="feature-box">
+            <h3>ثبت سوابق تبلیغی</h3>
+            <p>امکان ثبت و مستندسازی سوابق فعالیت‌های تبلیغی مطابق ضوابط.</p>
+          </div>
+          <div class="feature-box">
+            <h3>ثبت سوابق بسیجی</h3>
+            <p>امکان ثبت سوابق فعالیت‌های بسیجی از طریق مراجع ذی‌ربط.</p>
+          </div>
+          <div class="feature-box">
+            <h3>مشارکت و تجربه تشکیلاتی</h3>
+            <p>حضور در طرح‌ها و برنامه‌های جهادی و کسب تجربه و مسئولیت‌پذیری.</p>
+          </div>
+        </div>
+
+        <div class="notice">
+          <strong>توجه:</strong> بهره‌مندی از مزایا و ثبت سوابق، منوط به انجام فعالیت مؤثر، مستمر و مورد تأیید گروه و مراجع ذی‌ربط، مطابق ضوابط مربوطه است.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        گروه جهادی تبلیغی مواسات | کانال رسمی در ایتا:
+        <a href="https://eitaa.com/mobaleq" target="_blank" rel="noopener noreferrer">eitaa.com/mobaleq</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
